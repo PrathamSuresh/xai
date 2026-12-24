@@ -1,5 +1,7 @@
 # Opening the Black Box: An End-to-End Explainable AI Audit
 
+**Team:** Pratham S, Pradhyumna KA, Kowshik M, Muhammed Vaseem Pallikal
+
 Two classification problems, one question: **is the model right for the right reasons?**
 
 This project trains and compares classifiers on an image dataset and a tabular sensor dataset, then uses explainable AI (XAI) methods to check what the best models rely on.
@@ -249,10 +251,10 @@ The datasets and trained models are not included.
 
 Group 11, Department of Computer Science and Engineering (Data Science), B.M.S. College of Engineering, Bengaluru. Built for the Responsible and Explainable AI course.
 
-- Muhammed Vaseem
 - Pratham S
+- Pradhyumna KA
 - Kowshik M
-- Pradhyumna K A
+- Muhammed Vaseem Pallikal
 
 ## References
 
