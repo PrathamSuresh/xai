@@ -30,7 +30,6 @@ Both notebooks include their saved outputs, so you can read the results without 
 - [How to run](#how-to-run)
 - [Limitations](#limitations)
 - [Repository structure](#repository-structure)
-- [Team](#team)
 - [References](#references)
 
 ---
@@ -246,15 +245,6 @@ xai/
 ```
 
 The datasets and trained models are not included.
-
-## Team
-
-Group 11, Department of Computer Science and Engineering (Data Science), B.M.S. College of Engineering, Bengaluru. Built for the Responsible and Explainable AI course.
-
-- Pratham S
-- Pradhyumna KA
-- Kowshik M
-- Muhammed Vaseem Pallikal
 
 ## References
 
